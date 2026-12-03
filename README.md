@@ -8,7 +8,11 @@
 مهند محروس----> تجربة الأدوات وتطوير المشاهد والمخرجات المطلوبة.
 اسم المحاضر : إيهاب محمد عبيد.
 OUT OF THE SYSTEM : https://drive.google.com/file/d/1gRIiYlTAfnVlZdv6d5ws776NtzCoOThV/view?usp=sharing
-[Uploading Out_of_the_System_v2.pdf…]()
+
+
+Presentation: [Uploading Out_of_the_System_v2.pptx…]()
+
+
 
 
 
