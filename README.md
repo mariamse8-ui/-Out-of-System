@@ -64,3 +64,6 @@
 [Watch the film – Out of the System](https://drive.google.com/file/d/192lUJhDWK1-6IVL3TcS9VipD_Zgh6Nnn/view?usp=sharing)
 
 
+## Project Presentation
+[View the project presentation (PDF)](https://drive.google.com/file/d/1KMOPEjD3HXq758a8cWjS9d4jbAf3QquZ/view?usp=drive_link)
+
