@@ -60,6 +60,9 @@
 ## Instructor
 **إيهاب محمد عبيد**
 
+## Project Presentation
+[View the project presentation (PDF)](Presentation.pdf)
+
 ## Movie Link
 [Watch the film – Out of the System](https://drive.google.com/file/d/192lUJhDWK1-6IVL3TcS9VipD_Zgh6Nnn/view?usp=sharing)
 
